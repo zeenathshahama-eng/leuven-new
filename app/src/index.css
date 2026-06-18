@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 43 32% 63%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 17%;
+    --muted-foreground: 0 0% 43%;
+    --accent: 43 32% 63%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 17%;
+    --input: 0 0% 17%;
+    --ring: 43 32% 63%;
+    --radius: 0.75rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-deep-black text-white font-body antialiased;
+    overflow-x: hidden;
+  }
+
+  * {
+    @apply border-charcoal;
+  }
+
+  ::selection {
+    background-color: rgba(200, 183, 122, 0.3);
+    color: #ffffff;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-[60px] px-5 md:py-[120px] md:px-10 lg:px-20;
+  }
+
+  .content-container {
+    @apply max-w-content mx-auto w-full;
+  }
+
+  .text-label {
+    @apply font-body text-[14px] font-medium uppercase tracking-[0.05em] text-gold;
+  }
+
+  .text-label-small {
+    @apply font-body text-[12px] font-bold uppercase tracking-[0.08em];
+  }
+
+  .heading-hero {
+    @apply font-display text-[48px] md:text-[64px] lg:text-[90px] font-normal leading-[1.1] tracking-[-0.02em] text-white;
+  }
+
+  .heading-1 {
+    @apply font-display text-[42px] md:text-[55px] lg:text-[70px] font-normal leading-[1.15] tracking-[-0.02em] text-white;
+  }
+
+  .heading-2 {
+    @apply font-display text-[36px] md:text-[48px] lg:text-[55px] font-normal leading-[1.2] tracking-[-0.01em] text-white;
+  }
+
+  .heading-3 {
+    @apply font-display text-[28px] md:text-[36px] lg:text-[42px] font-normal leading-[1.25] tracking-[-0.01em] text-white;
+  }
+
+  .heading-4 {
+    @apply font-display text-[24px] md:text-[28px] lg:text-[32px] font-normal leading-[1.3] text-white;
+  }
+
+  .body-large {
+    @apply font-body text-[18px] md:text-[20px] font-light leading-[1.6] text-off-white;
+  }
+
+  .body {
+    @apply font-body text-[16px] md:text-[18px] font-normal leading-[1.6] text-off-white;
+  }
+
+  .body-small {
+    @apply font-body text-[14px] md:text-[16px] font-normal leading-[1.6] text-light-gray;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center h-12 px-8 rounded-full font-body text-[14px] font-medium uppercase tracking-[0.05em] bg-soft-black text-white transition-all duration-400 hover:bg-charcoal;
+  }
+
+  .btn-white {
+    @apply inline-flex items-center justify-center h-12 px-8 rounded-full font-body text-[14px] font-medium uppercase tracking-[0.05em] bg-white text-deep-black transition-all duration-400 hover:bg-off-white;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center h-12 px-8 rounded-full font-body text-[14px] font-medium uppercase tracking-[0.05em] bg-gold text-deep-black transition-all duration-400 hover:brightness-110;
+  }
+}
+
+@layer utilities {
+  .duration-400 {
+    transition-duration: 400ms;
+  }
+
+  .perspective-1200 {
+    perspective: 1200px;
+  }
+
+  .grayscale-hover {
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+  }
+
+  .grayscale-hover:hover {
+    filter: grayscale(0%);
+  }
+}
